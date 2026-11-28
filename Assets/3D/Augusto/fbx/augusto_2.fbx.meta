@@ -1,0 +1,500 @@
+fileFormatVersion: 2
+guid: 646e32fa604026448ad0bf3384107c9d
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cabeca_Nova_Mat
+    second: {fileID: 2100000, guid: b74bc51278c2ca045a2c56a6621f008b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Calca_Mat
+    second: {fileID: 2100000, guid: c4c2fa7d881b8c64ba333fca11d45a69, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camisa_Mat
+    second: {fileID: 2100000, guid: 19da8f84b91e203438454f5b8e9c4041, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Colarinho_Mat
+    second: {fileID: 2100000, guid: 2ff91fb772541554296ad68c617fbc70, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Coturno_Mat
+    second: {fileID: 2100000, guid: 961f54a341e20eb46b176e24efe5664a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: e665c74888d26854cacfb1db7ae2c23b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Orelha_L_Mat
+    second: {fileID: 2100000, guid: 347e89a28b01cbd48adc9bd7b483fa3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Orelha_R_Mat
+    second: {fileID: 2100000, guid: 347e89a28b01cbd48adc9bd7b483fa3f, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Cintura
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Coxa.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Coxa.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Perna.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Perna.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Calcanhar.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Calcanhar.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Peito
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Clavicula
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: "Cabe\xE7a"
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Ombro.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Ombro.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Braco.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Braco.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Antebraco.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Antebraco.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Mao.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Mao.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Pe.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Pe.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: augusto_2(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Armature
+      parentName: augusto_2(Clone)
+      position: {x: 0.0024266415, y: 0.9563653, z: 0.00055132434}
+      rotation: {x: -0.7071069, y: 0, z: 0, w: 0.7071067}
+      scale: {x: 0.26615718, y: 0.26615718, z: 0.26615718}
+    - name: Cintura
+      parentName: Armature
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.70710677, y: 0.00000012856094, z: 0.00000002319381, w: 0.7071068}
+      scale: {x: 0.9999992, y: 0.9999992, z: 0.9999992}
+    - name: Peito
+      parentName: Cintura
+      position: {x: -0, y: 1, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000004}
+    - name: Clavicula
+      parentName: Peito
+      position: {x: -0, y: 1.130683, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: "Cabe\xE7a"
+      parentName: Clavicula
+      position: {x: -0, y: 0.5352144, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "Cabe\xE7a_end"
+      parentName: "Cabe\xE7a"
+      position: {x: -0, y: 0.94142723, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: Ombro.L
+      parentName: Peito
+      position: {x: -0, y: 1.130683, z: 0}
+      rotation: {x: -0.000000059604645, y: 0.000000058440833, z: 0.7437361, w: 0.6684734}
+      scale: {x: 1.0000004, y: 1.0000004, z: 0.9999999}
+    - name: Braco.L
+      parentName: Ombro.L
+      position: {x: -0.00000014156106, y: 0.70698977, z: -7.6383344e-14}
+      rotation: {x: -0.0000000048367177, y: -0.00000012875529, z: -0.05492273, w: 0.9984907}
+      scale: {x: 1.0000013, y: 1.0000014, z: 1.0000001}
+    - name: Antebraco.L
+      parentName: Braco.L
+      position: {x: 0.00000013876706, y: 1.2464769, z: 0.000000020489097}
+      rotation: {x: 0.010458515, y: 0.000017847384, z: 0.0017063615, w: 0.9999439}
+      scale: {x: 1.0000021, y: 1.0000018, z: 1.0000005}
+    - name: Mao.L
+      parentName: Antebraco.L
+      position: {x: -0.000000110827386, y: 1.1297494, z: -0.000000048428774}
+      rotation: {x: -0.033691384, y: 0.00000004060529, z: 0.00000002056654, w: 0.9994323}
+      scale: {x: 1.0000007, y: 0.99999994, z: 0.9999997}
+    - name: Mao.L_end
+      parentName: Mao.L
+      position: {x: 0.000000033527613, y: 0.508589, z: -0.000000029802322}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1.0000013, y: 1.0000021, z: 1.0000006}
+    - name: Polegar.L
+      parentName: Antebraco.L
+      position: {x: -0.000000110827386, y: 1.1297494, z: -0.000000048428774}
+      rotation: {x: 0.42589214, y: 0.014482846, z: 0.08083446, w: 0.90103936}
+      scale: {x: 1.0000011, y: 1.0000006, z: 0.99999994}
+    - name: Polegar.L_end
+      parentName: Polegar.L
+      position: {x: 0.000000037252903, y: 0.30056256, z: -0.00000011920929}
+      rotation: {x: 0.00000005960463, y: -0.000000040978183, z: 0.000000020954753, w: 1}
+      scale: {x: 1.0000008, y: 1.0000014, z: 0.9999997}
+    - name: Ombro.R
+      parentName: Peito
+      position: {x: -0, y: 1.130683, z: 0}
+      rotation: {x: -0.000000059604645, y: -0.000000090570786, z: -0.743736, w: 0.6684734}
+      scale: {x: 1.0000005, y: 1.0000005, z: 0.9999999}
+    - name: Braco.R
+      parentName: Ombro.R
+      position: {x: 0.00000014156106, y: 0.70698977, z: -1.3322676e-13}
+      rotation: {x: -0.000000004962981, y: 0.00000025145476, z: 0.05492267, w: 0.9984907}
+      scale: {x: 0.9999987, y: 0.99999905, z: 1.0000001}
+    - name: Antebraco.R
+      parentName: Braco.R
+      position: {x: 0.00000008381903, y: 1.2464767, z: -0.000000013038516}
+      rotation: {x: 0.010458452, y: -0.000017951801, z: -0.0017063245, w: 0.9999439}
+      scale: {x: 1.0000031, y: 1.0000027, z: 1.0000005}
+    - name: Mao.R
+      parentName: Antebraco.R
+      position: {x: 0.000000018626451, y: 1.1297497, z: 0.000000055879354}
+      rotation: {x: -0.033691358, y: -0.00000044631076, z: -0.0000003551856, w: 0.9994324}
+      scale: {x: 1.000001, y: 1.0000005, z: 0.99999917}
+    - name: Mao.R_end
+      parentName: Mao.R
+      position: {x: 0.000000016763806, y: 0.5085887, z: 0.000000067055225}
+      rotation: {x: -0.000000026077023, y: 0.00000047723836, z: 0.00000034263425, w: 1}
+      scale: {x: 1.0000015, y: 1.0000017, z: 1.0000005}
+    - name: Polegar.R
+      parentName: Antebraco.R
+      position: {x: 0.000000018626451, y: 1.1297497, z: 0.000000055879354}
+      rotation: {x: 0.4258923, y: -0.014484684, z: -0.08083606, w: 0.9010392}
+      scale: {x: 1.0000008, y: 1.0000004, z: 1.0000002}
+    - name: Polegar.R_end
+      parentName: Polegar.R
+      position: {x: -0.00000010430813, y: 0.30056244, z: 0.00000009685755}
+      rotation: {x: -0.00000026822084, y: 0.0000023879104, z: 0.00000077206624, w: 1}
+      scale: {x: 0.9999999, y: 1.0000001, z: 0.9999989}
+    - name: Coxa.L
+      parentName: Cintura
+      position: {x: -0.4842133, y: -0.03970921, z: -9.113599e-11}
+      rotation: {x: -0.0000007808917, y: 0.03886032, z: 0.9992447, w: -0.00000009119793}
+      scale: {x: 1.0000015, y: 1.0000012, z: 1.00001}
+    - name: Perna.L
+      parentName: Coxa.L
+      position: {x: 0.000000023817805, y: 1.4604677, z: -0.0000000100509965}
+      rotation: {x: -0.06746262, y: 0.0005526869, z: 0.0074346648, w: 0.99769396}
+      scale: {x: 1.000004, y: 1.0000037, z: 0.9999988}
+    - name: Calcanhar.L
+      parentName: Perna.L
+      position: {x: 0.000000035406117, y: 1.9810406, z: 0.000000079604206}
+      rotation: {x: 0.7270484, y: -0.0054550017, z: -0.0050814943, w: 0.68654585}
+      scale: {x: 1.0000029, y: 1.000001, z: 1.0000017}
+    - name: Pe.L
+      parentName: Calcanhar.L
+      position: {x: 0.000000012590676, y: 0.2807164, z: -0.000000064960645}
+      rotation: {x: -0, y: -0.0000000032596286, z: 0.00000002235174, w: 1}
+      scale: {x: 1.0000007, y: 0.99999934, z: 0.99999946}
+    - name: Pe.L_end
+      parentName: Pe.L
+      position: {x: -0.000000008869308, y: 0.35416734, z: -0.00000036059498}
+      rotation: {x: -6.617444e-24, y: -0, z: -0, w: 1}
+      scale: {x: 0.99999964, y: 0.99999976, z: 0.9999997}
+    - name: Coxa.R
+      parentName: Cintura
+      position: {x: 0.4842133, y: -0.039709207, z: -5.3357363e-10}
+      rotation: {x: 0.0000005352681, y: 0.03886032, z: 0.9992447, w: 0.000000083755}
+      scale: {x: 1.0000015, y: 1.0000012, z: 1.00001}
+    - name: Perna.R
+      parentName: Coxa.R
+      position: {x: -0.00000004793636, y: 1.4604677, z: -0.000000009976247}
+      rotation: {x: -0.06746262, y: -0.00055253896, z: -0.007434694, w: 0.99769396}
+      scale: {x: 1.0000042, y: 1.0000037, z: 0.9999988}
+    - name: Calcanhar.R
+      parentName: Perna.R
+      position: {x: -0.000000050298606, y: 1.9810404, z: 0.000000048131824}
+      rotation: {x: 0.72704834, y: 0.005454749, z: 0.005081752, w: 0.68654585}
+      scale: {x: 1.0000029, y: 1.0000014, z: 1.0000019}
+    - name: Pe.R
+      parentName: Calcanhar.R
+      position: {x: -0.0000000130122295, y: 0.2807164, z: -0.000000057420266}
+      rotation: {x: -0.00000017881392, y: 0.0000000025611369, z: -0.0000000456348, w: 1}
+      scale: {x: 1.0000039, y: 1.0000005, z: 1.0000015}
+    - name: Pe.R_end
+      parentName: Pe.R
+      position: {x: 0.000000008937125, y: 0.35416734, z: -0.0000004120397}
+      rotation: {x: 0.00000023841855, y: 4.6566145e-10, z: 0.000000059138976, w: 1}
+      scale: {x: 1.000001, y: 0.99999946, z: 0.9999996}
+    - name: Cabeca_Nova
+      parentName: augusto_2(Clone)
+      position: {x: 0.0024266276, y: 1.1487699, z: 0.0005512851}
+      rotation: {x: -0.000000053385083, y: 0.70710695, z: 0.70710665, w: 0.00000005338507}
+      scale: {x: 0.24000002, y: 0.24000002, z: 0.24000002}
+    - name: Calca
+      parentName: augusto_2(Clone)
+      position: {x: 0.0024266278, y: 1.1487659, z: 0.00055128516}
+      rotation: {x: -0.000000053385076, y: 0.70710695, z: 0.70710665, w: 0.00000005338508}
+      scale: {x: 0.24000002, y: 0.24000002, z: 0.24000002}
+    - name: Camisa
+      parentName: augusto_2(Clone)
+      position: {x: 0.0024266278, y: 1.1487659, z: 0.00055128516}
+      rotation: {x: -0.000000053385076, y: 0.70710695, z: 0.70710665, w: 0.00000005338508}
+      scale: {x: 0.24000002, y: 0.24000002, z: 0.24000002}
+    - name: Coturno
+      parentName: augusto_2(Clone)
+      position: {x: 0.0024266278, y: 1.1487659, z: 0.00055128516}
+      rotation: {x: -0.000000053385076, y: 0.70710695, z: 0.70710665, w: 0.00000005338508}
+      scale: {x: 0.24000002, y: 0.24000002, z: 0.24000002}
+    - name: Cube
+      parentName: augusto_2(Clone)
+      position: {x: 0.0024266278, y: 1.1487659, z: 0.00055128516}
+      rotation: {x: -0.000000053385076, y: 0.70710695, z: 0.70710665, w: 0.00000005338508}
+      scale: {x: 0.24000002, y: 0.24000002, z: 0.24000002}
+    - name: Orelha_L
+      parentName: augusto_2(Clone)
+      position: {x: -0.10708705, y: 1.7780527, z: 0.0077529806}
+      rotation: {x: -0.1313245, y: 0.69480497, z: 0.69480485, w: 0.13132447}
+      scale: {x: 0.23556013, y: 0.23556015, z: 0.23556021}
+    - name: Orelha_R
+      parentName: augusto_2(Clone)
+      position: {x: 0.1150128, y: 1.7780526, z: 0.007752974}
+      rotation: {x: -0.3610419, y: 0.6079876, z: 0.60798734, w: 0.36104187}
+      scale: {x: 0.23556021, y: 0.23556021, z: 0.23556021}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
