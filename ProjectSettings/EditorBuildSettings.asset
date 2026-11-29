@@ -6,8 +6,29 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/Menu Inicial.unity
+    guid: f71adf299bacbf34990d2e2332021fde
+  - enabled: 1
+    path: Assets/Scenes/Cenas Atividade/3D.unity
+    guid: 9b8a93455dda192408bda57e1da56e80
+  - enabled: 1
+    path: Assets/Scenes/Cenas Atividade/Terreno.unity
+    guid: a7f87fa88ea449948a85f6d58db83317
+  - enabled: 1
+    path: Assets/Scenes/Cenas Atividade/Camera.unity
+    guid: 2f986ad628299844883705abe2b6996b
+  - enabled: 1
+    path: Assets/Scenes/Cenas Atividade/Colisao.unity
+    guid: 7881fd9a666d08845a00107cfce9368c
+  - enabled: 1
+    path: Assets/Scenes/Cenas Atividade/Fisica.unity
+    guid: c799b5e01af20654a96329d5110dcfaa
+  - enabled: 0
+    path: Assets/Scenes/Cenas Atividade/Estrutura.unity
+    guid: 6abdb03b6f0eebd4ea4042b23c14adc4
+  - enabled: 1
+    path: Assets/Scenes/Cenas Atividade/IA.unity
+    guid: 20aa178ffb9f9f242ae920134c6a007b
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -17,8 +17,11 @@ AudioMixerController:
   m_UpdateMode: 0
   m_ExposedParameters:
   - guid: 38815a1919d81274abb5e3369afa4f07
-    name: MyExposedParam
-  m_AudioMixerGroupViews: []
+    name: VolumeMaster
+  m_AudioMixerGroupViews:
+  - guids:
+    - 526eda2997dbed84d8132f4daba4e51b
+    name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
 --- !u!243 &24300002
